@@ -77,6 +77,8 @@ Every word in a review texts belongs to one or more topics. Using LDA, we can on
 
 <h1 style="color:blue;">Results</h1>
 
+<p> As visible from the table below, using the review text in combination with the numerical ratings hailed better results in terms of both RMSE and MAE. The HFT model performed the best with an RMSE of 1.1 on the whole  750K reviews, and an RMSE of 1.02 on 20K reviews. We did not run the Collaborative Filtering model or Latent  Dirichlet Allocation model on the 750K dataset.  Additionally, it is interesting to note that most of our  baseline methods (using only ratings) performed either  better or roughly the same on the larger dataset,  whereas the HFT model performed slightly worse.</p>
+
 <style>
 table {
     font-family: arial, sans-serif;
@@ -161,6 +163,14 @@ tr:nth-child(even) {
 
 </body>
 
+<h1 style="color:blue;">Takeaways</h1>
+
+Using review topics in conjunction with ratings  gives better recommendations than traditional  methods
+It is difficult to make accurate predictions by  relying on review text and biases alone (LDA)
+HFT is dataset dependent - some categories of  items have reviews that better express the  subjective tastes of the user/properties of the item
+Beyond a certain value, increasing the number of  topics gives negligible improvements in RMSE
+App reviews are short and to-the-point, and  mostly positive
+
 <h1 style="color:blue;">Discussion</h1>
 
 HFT is dataset size dependent. As the dataset size increases, the value of “ratings” over “reviews” decreases, that is, reviews become more important. Thus, when we ran on the 5-core dataset, we got better results for baseline methods as compared to HFT. But on the complete datasets, the HFT model got better results as seen in the Julian's paper.
@@ -169,9 +179,18 @@ HFT is dataset size dependent. As the dataset size increases, the value of “ra
 
 * Creating a test set such that all items & users are in the train set too.
 
+* Creating an automated Amazon ASIN lookup tool  which is usually a paid service
+
 * LDA Topics are not well defined for the dataset we chose.
 
 * No ground truth for the predictions by using review texts only.
+
+
+<h1 style="color:blue;">What's Next</h1>
+
+* Word2Vec or GloVe can be used as part of hidden  topic extraction from reviews
+
+* The HFT model may be adapted to work with implicit data instead of ratings, along with reviews.
 
 
 <h1 style="color:blue;">Ethical Considerations</h1>
