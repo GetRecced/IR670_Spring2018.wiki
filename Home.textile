@@ -52,6 +52,7 @@ Half of the ratings are 5s
 
 Average rating is 3.96
 
-
+<table><tr><td><img src='files/Overall_ratings_distribution.png'></td><td>
+<img src='files/ratingsNumber_vs_averageRating.png'></td></tr></table>
 
 
