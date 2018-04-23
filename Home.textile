@@ -64,34 +64,6 @@ Average rating is 3.96
 
 !https://github.com/GetRecced/IR670_Spring2018/blob/master/LDA_Topics.png!
 
-<h1 style="color:blue;">Discussion</h1>
-
-HFT is dataset size dependent. As the dataset size increases, the value of “ratings” over “reviews” decreases, that is, reviews become more important. Thus, when we ran on the 5-core dataset, we got better results for baseline methods as compared to HFT. But on the complete datasets, the HFT model got better results as seen in the Julian's paper.
-
-<h1 style="color:blue;">Challenges</h1>
-
-* Creating a test set such that all items & users are in the train set too.
-
-* LDA Topics are not well defined for the dataset we chose.
-
-* No ground truth for the predictions by using review texts only.
-
-
-<h1 style="color:blue;">Ethical Considerations</h1>
-
-* Recommending violent/inappropriate apps to children?
-
-* User profiles used for personalized recommendation may be used for malicious purposes like
-
-* Profile injection is also a possible attack to push or nuke items.
-
-<h1 style="color:blue;">References</h1>
-
-Julian McAuley and Jure Leskovec. 2013. Hidden factors and hidden topics: understanding rating dimensions
-with review text. In Proceedings of the 7th ACM conference on Recommender systems (RecSys '13). ACM, New
-York, NY, USA, 165-172. DOI=http://dx.doi.org/10.1145/2507157.2507163
-
-
 <h1 style="color:blue;">Results</h1>
 
 <style>
@@ -145,30 +117,6 @@ tr:nth-child(even) {
   </tr>
 </table>
 
-</body>
-</html>
-
-
-<style>
-table {
-    font-family: arial, sans-serif;
-    border-collapse: collapse;
-    width: 100%;
-}
-
-td, th {
-    border: 1px solid #dddddd;
-    text-align: left;
-    padding: 8px;
-}
-
-tr:nth-child(even) {
-    background-color: #dddddd;
-}
-</style>
-
-
-<body>
 <h2 style="color:blue;">Results on small dataset</h2>
 <table>
   <tr>
@@ -203,5 +151,30 @@ tr:nth-child(even) {
 </body>
 </html>
 
+<h1 style="color:blue;">Discussion</h1>
 
+HFT is dataset size dependent. As the dataset size increases, the value of “ratings” over “reviews” decreases, that is, reviews become more important. Thus, when we ran on the 5-core dataset, we got better results for baseline methods as compared to HFT. But on the complete datasets, the HFT model got better results as seen in the Julian's paper.
+
+<h1 style="color:blue;">Challenges</h1>
+
+* Creating a test set such that all items & users are in the train set too.
+
+* LDA Topics are not well defined for the dataset we chose.
+
+* No ground truth for the predictions by using review texts only.
+
+
+<h1 style="color:blue;">Ethical Considerations</h1>
+
+* Recommending violent/inappropriate apps to children?
+
+* User profiles used for personalized recommendation may be used for malicious purposes like
+
+* Profile injection is also a possible attack to push or nuke items.
+
+<h1 style="color:blue;">References</h1>
+
+Julian McAuley and Jure Leskovec. 2013. Hidden factors and hidden topics: understanding rating dimensions
+with review text. In Proceedings of the 7th ACM conference on Recommender systems (RecSys '13). ACM, New
+York, NY, USA, 165-172. DOI=<a href="http://dx.doi.org/10.1145/2507157.2507163">http://dx.doi.org/10.1145/2507157.2507163</a>
 
