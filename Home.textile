@@ -52,7 +52,12 @@ Half of the ratings are 5s
 
 Average rating is 3.96
 
-<table><tr><td><img src='files/Overall_ratings_distribution.png'></td><td>
-<img src='files/ratingsNumber_vs_averageRating.png'></td></tr></table>
+!https://github.com/GetRecced/IR670_Spring2018/blob/master/Overall_ratings_distribution.png!
+
+!https://github.com/GetRecced/IR670_Spring2018/blob/master/ratingsNumber_vs_averageRating.png!
+
+!https://github.com/GetRecced/IR670_Spring2018/blob/master/no_ratings_per_item.png!
+
+!https://github.com/GetRecced/IR670_Spring2018/blob/master/no_ratings_per_user.png!
 
 
