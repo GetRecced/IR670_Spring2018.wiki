@@ -46,19 +46,29 @@
 
 <h1 style="color:blue;">Data Distribution:</h1>
 
-Half of the ratings are 5s
+About half of the items have ratings of 5.
 
-Average rating is 3.96
+Average rating is 3.96. 
 
-!https://github.com/GetRecced/IR670_Spring2018/blob/master/Overall_ratings_distribution.png!
+As shown in the second graph, most of the items have ratings around or over 4.
 
-!https://github.com/GetRecced/IR670_Spring2018/blob/master/ratingsNumber_vs_averageRating.png!
+<table>
+    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Overall_ratings_distribution.png'></td><td>
+    <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/ratingsNumber_vs_averageRating.png'></td></tr>
+</table>
 
 <h1 style="color:blue;">User Rating Behavior and Item Rating Relationship:</h1>
 
-!https://github.com/GetRecced/IR670_Spring2018/blob/master/no_ratings_per_item.png!
+<table>
+  <tr>
+    <td>On an average, an item has 57 ratings. </td>
+    <td>On an average, a user rates about 9 items. </td>
+  </tr>
+<table>
 
-!https://github.com/GetRecced/IR670_Spring2018/blob/master/no_ratings_per_user.png!
+    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/no_ratings_per_item.png'></td><td>
+    <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/no_ratings_per_user.png'></td></tr>
+</table>
 
 <h1 style="color:blue;">Latent Dirichlet Allocation (LDA)</h1>
 
