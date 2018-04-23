@@ -113,9 +113,9 @@ tr:nth-child(even) {
     <td>1.32 </td>
     <td>1.23 </td>
     <td>Mexico</td>
-    <td>1.1822 </td>
+    <td>1.18 </td>
     <td>Francisco Chang </td>
-    <td>1.56 </td>
+    <td>1.1 </td>
   </tr>
   <tr>
     <td>MAE</td>
@@ -124,7 +124,7 @@ tr:nth-child(even) {
     <td>Mexico </td>
     <td>0.9127 </td>
     <td>Francisco Chang </td>
-    <td>1.13 </td>
+    <td>0.85 </td>
   </tr>
 </table>
 
@@ -144,18 +144,18 @@ tr:nth-child(even) {
     <td>1.26 </td>
     <td>1.37 </td>
     <td>1.33</td>
-    <td>1.1854 </td>
+    <td>1.18 </td>
     <td>1.4 </td>
-    <td>1.7405 </td>
+    <td>1.02 </td>
   </tr>
   <tr>
     <td>MAE</td>
     <td>0.98 </td>
     <td>1.00 </td>
     <td>0.93 </td>
-    <td>0.9112 </td>
+    <td>0.91 </td>
     <td>1.03 </td>
-    <td>1.285548 </td>
+    <td>0.76 </td>
   </tr>
 </table>
 
