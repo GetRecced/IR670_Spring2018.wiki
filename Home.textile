@@ -149,7 +149,6 @@ tr:nth-child(even) {
 </table>
 
 </body>
-</html>
 
 <h1 style="color:blue;">Discussion</h1>
 
