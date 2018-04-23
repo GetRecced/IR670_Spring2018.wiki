@@ -15,10 +15,15 @@
   <li>Hidden Factors as Topics (HFT)</li>
 </ul>
 
+<h1 style="color:blue;">Motivation</h1>
+
+In today’s world of ubiquitous digital content, the number  of choices we have are overwhelming. In an effort to  understand how recommender systems can make better  predictions, we decided to explore the impact of review  text on suggesting relevant items to users and helping  them discover the content they are looking for. We  hypothesized that using review text would produce  better recommendations than traditional ratings-only  based approaches to recommendation systems.
 
 <h1 style="color:blue;">Datasets Used:</h1>
      <h2 style="color:blue;">Amazon App Dataset:</h2>
 
+<p> We used the “Apps for Android” 5-core Dataset which  contains both product ratings and reviews. The dataset  contains 752,937 entries with 87,271 users and 13,209  products (mobile apps). The data is from Amazon.com  and has been collected by Julian McAuley, UCSD. </p>
+<p> Below is the snippet of the data: </p>
 <p>
 {
 "reviewerID": "A1N4O8VOJZTDVB", 
@@ -171,9 +176,6 @@ HFT is dataset dependent - some categories of  items have reviews that better ex
 Beyond a certain value, increasing the number of  topics gives negligible improvements in RMSE
 App reviews are short and to-the-point, and  mostly positive
 
-<h1 style="color:blue;">Discussion</h1>
-
-HFT is dataset size dependent. As the dataset size increases, the value of “ratings” over “reviews” decreases, that is, reviews become more important. Thus, when we ran on the 5-core dataset, we got better results for baseline methods as compared to HFT. But on the complete datasets, the HFT model got better results as seen in the Julian's paper.
 
 <h1 style="color:blue;">Challenges</h1>
 
