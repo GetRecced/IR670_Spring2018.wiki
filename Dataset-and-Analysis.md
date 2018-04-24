@@ -23,8 +23,7 @@
     "reviewText": "Oh, how my little grandson loves this app. He's always asking for \"Monkey.\" Grandma has tired of it long before he has. Finding the items on each page that he can touch and activate is endlessly entertaining for him, at least for now. Well worth the $.99.", "overall": 5.0, "summary": "2-year-old loves it", 
     "unixReviewTime": 1323043200, 
     "reviewTime": "12 5, 2011"
-}
-</code></pre>
+}</code></pre>
 
 </p>
 
