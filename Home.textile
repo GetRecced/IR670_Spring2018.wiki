@@ -25,6 +25,7 @@ In today’s world of ubiquitous digital content, the number  of choices we have
 <p> We used the “Apps for Android” 5-core Dataset which  contains both product ratings and reviews. The dataset  contains 752,937 entries with 87,271 users and 13,209  products (mobile apps). The data is from Amazon.com  and has been collected by Julian McAuley, UCSD. </p>
 <p> Below is the snippet of the data: </p>
 <p>
+<pre><code>
 {
 "reviewerID": "A1N4O8VOJZTDVB", 
 "asin": "B004A9SDD8", 
@@ -46,6 +47,7 @@ In today’s world of ubiquitous digital content, the number  of choices we have
 "unixReviewTime": 1323043200, 
 "reviewTime": "12 5, 2011"
 }
+</code></pre>
 
 </p>
 
