@@ -36,7 +36,7 @@ Average rating is 3.96.
 As shown in the second graph, most of the items have ratings around or over 4.
 <html>
 <table>
-    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/Overall_ratings_distribution.png'></td><td>
+    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/piechart.png'></td><td>
     <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/ratingsNumber_vs_averageRating.png'></td></tr>
 </table>
 
@@ -49,8 +49,8 @@ As shown in the second graph, most of the items have ratings around or over 4.
   </tr>
 </table>
 <table>
-    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/no_ratings_per_item.png'></td><td>
-    <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/no_ratings_per_user.png'></td></tr>
+    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/histogram_%23ratings%20per%20item.png'></td><td>
+    <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/histogram_%23ratings%20per%20user.png'></td></tr>
 </table>
 <style>
 table {
