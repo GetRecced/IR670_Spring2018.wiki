@@ -1,8 +1,8 @@
-<h2 style="color:blue;">Amazon App Dataset:</h2>
+## Amazon App Dataset
 
-<p> We used the “Apps for Android” 5-core Dataset which  contains both product ratings and reviews. The dataset  contains 752,937 entries with 87,271 users and 13,209  products (mobile apps). The data is from Amazon.com  and has been collected by Julian McAuley, UCSD. </p>
-<p> Below is the snippet of the data: </p>
-<p>
+We used the “Apps for Android” 5-core Dataset which  contains both product ratings and reviews. The dataset  contains 752,937 entries with 87,271 users and 13,209  products (mobile apps). The data is from Amazon.com  and has been collected by Julian McAuley, UCSD.
+Below is the snippet of the data:
+
 <pre><code>{
     "reviewerID": "A1N4O8VOJZTDVB", 
     "asin": "B004A9SDD8", 
@@ -25,30 +25,16 @@
     "reviewTime": "12 5, 2011"
 }</code></pre>
 
-</p>
 
-<h2 style="color:blue;">Data Distribution:</h2>
+## Dataset Analysis:
 
-About half of the items have ratings of 5.
-
-Average rating is 3.96. 
-
-As shown in the second graph, most of the items have ratings around or over 4.
-<html>
-<table>
+* About half of the items have ratings of 5.
+* Average rating is 3.96. 
+* On average, an item has 57 ratings. 
+* On an average, a user rates about 9 items. 
+<table style="width:200px;height:200px;">
     <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/piechart.png'></td><td>
     <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/scatter_plot.png'></td></tr>
-</table>
-
-<h3 style="color:blue;">User Rating Behavior and Item Rating Relationship:</h3>
-
-<table>
-  <tr>
-    <td>On an average, an item has 57 ratings. </td>
-    <td>On an average, a user rates about 9 items. </td>
-  </tr>
-</table>
-<table>
-    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/histogram_%23ratings%20per%20item.png'></td><td>
+<tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/histogram_%23ratings%20per%20item.png'></td><td>
     <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/histogram_%23ratings%20per%20user.png'></td></tr>
 </table>
