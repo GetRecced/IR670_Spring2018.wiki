@@ -2,7 +2,7 @@ Being a Graduate Course in Computer Science and Engineering (CSE) at Texas A&M U
 
 We outline below at a high level what programming languages we used, as well as which libraries and what purpose they were used for.
 
-### Programming Languages
+## Programming Languages
 
 #### Python
 
@@ -14,3 +14,5 @@ We outline below at a high level what programming languages we used, as well as 
 #### C++
 * Running of HFT models with custom modifications
 * Code to convert .json files to .votes files as required by HFT 
+
+## Libraries/Packages:
