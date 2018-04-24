@@ -53,7 +53,7 @@ In today’s world of ubiquitous digital content, the number  of choices we have
 
 </p>
 
-<h1 style="color:blue;">Data Distribution:</h1>
+<h2 style="color:blue;">Data Distribution:</h2>
 
 About half of the items have ratings of 5.
 
@@ -66,7 +66,7 @@ As shown in the second graph, most of the items have ratings around or over 4.
     <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/ratingsNumber_vs_averageRating.png'></td></tr>
 </table>
 
-<h1 style="color:blue;">User Rating Behavior and Item Rating Relationship:</h1>
+<h3 style="color:blue;">User Rating Behavior and Item Rating Relationship:</h3>
 
 <table>
   <tr>
@@ -79,7 +79,7 @@ As shown in the second graph, most of the items have ratings around or over 4.
     <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/no_ratings_per_user.png'></td></tr>
 </table>
 
-<h1 style="color:blue;">Latent Dirichlet Allocation (LDA)</h1>
+<h3 style="color:blue;">Latent Dirichlet Allocation (LDA)</h3>
 Every word in a review texts belongs to one or more topics. Using LDA, we can only observe the text and words,  not the topic themselves. We tried to find these hidden topics in the text reviews and below is the distribution of these topics. 
 
 !https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/LDA_Topics.png!
