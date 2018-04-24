@@ -1,3 +1,10 @@
+# Dataset
+* We used Amazon App Reviews dataset to work on. This dataset has over 700 thousand reviews and ratings. We cut down the dataset to the size 20 thousand.
+* The dataset has the special property that each product has at least 5 reviews/ratings and each user has given at least 5 reviews/ratings.
+* For splitting between training and testing data, we moved at least 1 review per user and at least 1 review per product to the test dataset and remaining to the train dataset.
+
+# Experiments
+
 We Compared and evaluated the following recommendation models:
 * Global Average Model
 * Baseline Model
