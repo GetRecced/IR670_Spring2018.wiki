@@ -37,7 +37,7 @@ As shown in the second graph, most of the items have ratings around or over 4.
 <html>
 <table>
     <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/piechart.png'></td><td>
-    <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/ratingsNumber_vs_averageRating.png'></td></tr>
+    <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/scatter_plot.png'></td></tr>
 </table>
 
 <h3 style="color:blue;">User Rating Behavior and Item Rating Relationship:</h3>
