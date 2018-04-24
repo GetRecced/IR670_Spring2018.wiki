@@ -9,15 +9,3 @@
 <h2 style="color:blue;">Motivation</h2>
 
 In today’s world of ubiquitous digital content, the number  of choices we have are overwhelming. In an effort to  understand how recommender systems can make better  predictions, we decided to explore the impact of review  text on suggesting relevant items to users and helping  them discover the content they are looking for. We  hypothesized that using review text would produce  better recommendations than traditional ratings-only  based approaches to recommendation systems.
-
-<h2 style="color:blue;">Discussion</h2>
-
-<h2 style="color:blue;">Conclusion</h2>
-
-<h2 style="color:blue;">Takeaways</h2>
-
-Using review topics in conjunction with ratings  gives better recommendations than traditional  methods
-It is difficult to make accurate predictions by  relying on review text and biases alone (LDA)
-HFT is dataset dependent - some categories of  items have reviews that better express the  subjective tastes of the user/properties of the item
-Beyond a certain value, increasing the number of  topics gives negligible improvements in RMSE
-App reviews are short and to-the-point, and  mostly positive
