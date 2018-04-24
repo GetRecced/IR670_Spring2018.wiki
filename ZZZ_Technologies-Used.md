@@ -10,10 +10,10 @@ We outline below at a high level what programming languages we used, as well as 
 * Scripts to split datasets into Train/test based on our customized requirements
 * Scripts to scrape Amazon website to reverse lookup product details from an ASIN (Amazon Standard Identification Number) code
 * Data Analysis and Exploration of our datasets
+* Code to convert .json files to .votes files as required by HFT 
 
 #### C++
 * Running of HFT models with custom modifications
-* Code to convert .json files to .votes files as required by HFT 
 
 ## Libraries/Packages:
 
