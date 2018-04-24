@@ -16,18 +16,18 @@
     <td>RMSE </td>
     <td>1.32 </td>
     <td>1.23 </td>
-    <td>Mexico</td>
+    <td>-</td>
     <td>1.18 </td>
-    <td>Francisco Chang </td>
+    <td>-</td>
     <td>1.1 </td>
   </tr>
   <tr>
     <td>MAE</td>
     <td>1.06 </td>
     <td>0.93 </td>
-    <td>Mexico </td>
+    <td>-</td>
     <td>0.9127 </td>
-    <td>Francisco Chang </td>
+    <td>-</td>
     <td>0.85 </td>
   </tr>
 </table>
