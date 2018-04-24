@@ -1,5 +1,5 @@
-## Takeaways
 
+## Takeaways
 Using review topics in conjunction with ratings  gives better recommendations than traditional  methods
 It is difficult to make accurate predictions by  relying on review text and biases alone (LDA)
 HFT is dataset dependent - some categories of  items have reviews that better express the  subjective tastes of the user/properties of the item
