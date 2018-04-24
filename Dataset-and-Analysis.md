@@ -50,7 +50,9 @@ As shown in the second graph, most of the items have ratings around or over 4.
 </table>
 <table>
 
-    <tr><td>![](https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/no_ratings_per_item.png)</td><td>![](https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/no_ratings_per_user.png)
+    <tr><td>
+![](https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/no_ratings_per_item.png)</td><td>
+![](https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/no_ratings_per_user.png)
     </td></tr>
 </table>
 <style>
