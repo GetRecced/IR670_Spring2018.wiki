@@ -20,7 +20,7 @@ We outline below at a high level what programming languages we used, as well as 
 | Library Name  | Usage         |  
 | ------------- |-------------|
 | Pandas      | Reading and writing data in 'dataframes' in Python |
-| SkLearn, Scipy, Numpy | Matrix operationsCalculation of RMSE, MAE, Pearson correlaation, etc     | 
+| SkLearn, Scipy, Numpy | Matrix operations, calculation of RMSE, MAE, Pearson correlation, etc     | 
 | Surprise | Implementation of SVD Approach      | 
 | Matplotlib | Plotting data for analysis |
 | Requests| Hitting URLs for Asin lookup|
