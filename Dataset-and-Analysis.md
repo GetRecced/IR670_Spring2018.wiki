@@ -33,7 +33,7 @@ Below is the snippet of the data:
 * On average, an item has 57 ratings. 
 * On an average, a user rates about 9 items. 
 <table>
-    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/piechart.png' style="width:50px"></td><td>
+    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/piechart.png'></td><td>
     <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/scatter_plot.png'></td></tr>
 <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/histogram_%23ratings%20per%20item.png'></td><td>
     <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/histogram_%23ratings%20per%20user.png'></td></tr>
