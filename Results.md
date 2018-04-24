@@ -23,6 +23,7 @@ Our metrics for evaluation are Root Mean Squared Error (RMSE) and Mean Absolute 
     <th>Approach 3 (SVD) </th>
     <th>Approach 4 (LDA) </th>
     <th>Approach 5 (HFT) </th>
+    <th>Percentage Improvement</th>
   </tr>
   <tr>
     <td>RMSE </td>
@@ -32,6 +33,7 @@ Our metrics for evaluation are Root Mean Squared Error (RMSE) and Mean Absolute 
     <td>1.18 </td>
     <td>-</td>
     <td>1.1 </td>
+    <td></td>
   </tr>
   <tr>
     <td>MAE</td>
@@ -41,6 +43,7 @@ Our metrics for evaluation are Root Mean Squared Error (RMSE) and Mean Absolute 
     <td>0.9127 </td>
     <td>-</td>
     <td>0.85 </td>
+    <td></td>
   </tr>
 </table>
 
@@ -54,6 +57,7 @@ Our metrics for evaluation are Root Mean Squared Error (RMSE) and Mean Absolute 
     <th>Approach 3 (SVD) </th>
     <th>Approach 4 (LDA) </th>
     <th>Approach 5 (HFT) </th>
+    <th>Percentage Improvement</th>
   </tr>
   <tr>
     <td>RMSE </td>
@@ -63,6 +67,7 @@ Our metrics for evaluation are Root Mean Squared Error (RMSE) and Mean Absolute 
     <td>1.18 </td>
     <td>1.4 </td>
     <td>1.02 </td>
+    <td></td>
   </tr>
   <tr>
     <td>MAE</td>
@@ -72,6 +77,7 @@ Our metrics for evaluation are Root Mean Squared Error (RMSE) and Mean Absolute 
     <td>0.91 </td>
     <td>1.03 </td>
     <td>0.76 </td>
+    <td></td>
   </tr>
 </table>
 
