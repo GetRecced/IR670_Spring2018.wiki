@@ -16,3 +16,11 @@ We outline below at a high level what programming languages we used, as well as 
 * Code to convert .json files to .votes files as required by HFT 
 
 ## Libraries/Packages:
+
+| Library Name  | Usage         |  
+| :-------------: |-------------|
+| Pandas      | Reading and writing data in 'dataframes' in Python |
+| Scipy      | Calculation of RMSE, MAE, Pearson correlaation      | 
+| Surprise | Implementation of SVD Approach      | 
+| Matplotlib | Plotting data for analysis |
+|||
