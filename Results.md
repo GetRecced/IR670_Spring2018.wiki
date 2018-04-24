@@ -13,10 +13,7 @@ Our metrics for evaluation are Root Mean Squared Error (RMSE) and Mean Absolute 
 
 ### Findings
 
-As visible from the table below, using the review text in combination with the numerical ratings hailed better results in terms of both RMSE and MAE. The HFT model performed the best with an RMSE of 1.1 on the whole  750K reviews, and an RMSE of 1.02 on 20K reviews. We did not run the Collaborative Filtering model or Latent  Dirichlet Allocation model on the 750K dataset.  Additionally, it is interesting to note that most of our baseline methods (using only ratings) performed either  better or roughly the same on the larger dataset, whereas the HFT model performed slightly worse.
-
-<body>
-<h3 style="color:blue;">Results on full dataset</h3>
+#### Results on full dataset (750K reviews)
 <table>
   <tr>
     <th> </th>
@@ -47,7 +44,7 @@ As visible from the table below, using the review text in combination with the n
   </tr>
 </table>
 
-<h3 style="color:blue;">Results on small dataset</h3>
+#### Results on small dataset (20K reviews)
 <table>
   <tr>
     <th> </th>
