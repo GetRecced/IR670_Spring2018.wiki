@@ -138,10 +138,3 @@ App reviews are short and to-the-point, and  mostly positive
 * LDA Topics are not well defined for the dataset we chose.
 
 * No ground truth for the predictions by using review texts only.
-
-
-<h1 style="color:blue;">What's Next</h1>
-
-* Word2Vec or GloVe can be used as part of hidden  topic extraction from reviews
-
-* The HFT model may be adapted to work with implicit data instead of ratings, along with reviews.
