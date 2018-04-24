@@ -18,7 +18,7 @@ We outline below at a high level what programming languages we used, as well as 
 ## Libraries/Packages:
 
 | Library Name  | Usage         |  
-| :-------------: |-------------|
+| ------------- |-------------|
 | Pandas      | Reading and writing data in 'dataframes' in Python |
 | Scipy      | Calculation of RMSE, MAE, Pearson correlaation      | 
 | Surprise | Implementation of SVD Approach      | 
