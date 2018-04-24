@@ -1,4 +1,4 @@
-<h1 style="color:blue;">Get Recced</h1><h2 App Recommendation using Reviews and Ratings/>
+<h1 style="color:blue;">Get Recced</h1><h2> ... App Recommendation using Reviews and Ratings</h2>
 
 <h1 style="color:blue;"> Abstract:</h1>
 
