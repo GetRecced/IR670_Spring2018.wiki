@@ -71,3 +71,5 @@ tr:nth-child(even) {
 }
 </style>
 </html>
+
+![](https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/no_ratings_per_user.png)
