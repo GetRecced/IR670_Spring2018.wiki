@@ -32,6 +32,7 @@ Below is the snippet of the data:
 * Average rating is 3.96. 
 * On average, an item has 57 ratings. 
 * On an average, a user rates about 9 items. 
+
 <table>
     <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/piechart.png'></td><td>
     <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/scatter_plot.png'></td></tr>
