@@ -20,7 +20,9 @@ We outline below at a high level what programming languages we used, as well as 
 | Library Name  | Usage         |  
 | ------------- |-------------|
 | Pandas      | Reading and writing data in 'dataframes' in Python |
-| Scipy      | Calculation of RMSE, MAE, Pearson correlaation      | 
+| ScikitLearn, Scipy | Calculation of RMSE, MAE, Pearson correlaation, etc     | 
 | Surprise | Implementation of SVD Approach      | 
 | Matplotlib | Plotting data for analysis |
-|||
+| Requests| Hitting URLs for Asin lookup|
+| BeautifulSoup| HTML Parsing |
+| pyLDAvis | Visualization of LDA topics |
