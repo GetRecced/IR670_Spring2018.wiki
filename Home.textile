@@ -145,14 +145,3 @@ App reviews are short and to-the-point, and  mostly positive
 * Word2Vec or GloVe can be used as part of hidden  topic extraction from reviews
 
 * The HFT model may be adapted to work with implicit data instead of ratings, along with reviews.
-
-
-<h1 style="color:blue;">Ethical Considerations</h1>
-
-* Recommending violent/inappropriate apps to children?
-
-* User profiles used for personalized recommendation may be used for malicious purposes like
-
-* Profile injection is also a possible attack to push or nuke items.
-
-<h1 style="color:blue;">Technologies Used</h1>
