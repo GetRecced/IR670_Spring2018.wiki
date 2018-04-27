@@ -11,3 +11,7 @@
 In today’s world of ubiquitous digital content, the number  of choices we have are overwhelming. In an effort to  understand how recommender systems can make better  predictions, we decided to explore the impact of review  text on suggesting relevant items to users and helping  them discover the content they are looking for. We  hypothesized that using review text would produce  better recommendations than traditional ratings-only  based approaches to recommendation systems.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/mZSO-7pSNu0?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/mZSO-7pSNu0/0.jpg" 
+alt="Play Project Video" width="240" height="180" border="10" /></a>
