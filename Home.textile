@@ -13,3 +13,6 @@ In today’s world of ubiquitous digital content, the number  of choices we have
 <div style="text-align:center">
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=mZSO-7pSNu0" target="_blank"><img src="http://img.youtube.com/vi/mZSO-7pSNu0/0.jpg" alt="Play Project Video" width="240" height="180" border="10" /></a>
 </div>
+
+    <tr><td><img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/piechart.png'></td><td>
+    <img src='https://github.com/GetRecced/IR670_Spring2018/blob/master/Images/Data%20Analysis/scatter_plot.png'></td></tr>
