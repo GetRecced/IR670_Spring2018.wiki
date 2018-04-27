@@ -12,6 +12,6 @@ In today’s world of ubiquitous digital content, the number  of choices we have
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/mZSO-7pSNu0?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=mZSO-7pSNu0
 " target="_blank"><img src="http://img.youtube.com/vi/mZSO-7pSNu0/0.jpg" 
 alt="Play Project Video" width="240" height="180" border="10" /></a>
